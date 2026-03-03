@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Task Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>📋 Quản Lý Công Việc</h1>
+
+<form id="task-form">
+    <input id="task-input" type="text"
+        placeholder="Nhập tên công việc...">
+    <button type="submit">Thêm</button>
+</form>
+
+<div class="board">
+
+    <div class="column">
+        <h2>⏳ Chờ xử lý</h2>
+        <div id="todo-list"></div>
+    </div>
+
+    <div class="column">
+        <h2>🚧 Đang làm</h2>
+        <div id="doing-list"></div>
+    </div>
+
+    <div class="column">
+        <h2>✅ Hoàn thành</h2>
+        <div id="done-list"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
